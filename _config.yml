@@ -182,7 +182,10 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/en-us/about_einstein.md
-  - _pages/pt-br/about_einstein.md
+  - _pages/pt-br/
+  - _books/pt-br/
+  - _posts/pt-br/
+  - _projects/pt-br/
   - purgecss.config.js
   - README.md
   - README.pt-br.md
@@ -344,7 +347,7 @@ external_links:
 # Jekyll Polyglot
 # -----------------------------------------------------------------------------
 
-languages: ["en-us", "pt-br", "fr-ca", 'jp-ja']
+languages: ["en-us", "jp-ja"]
 default_lang: "en-us"
 exclude_from_localization: ["assets"]
 lang_from_path: true

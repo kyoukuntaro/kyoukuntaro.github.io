@@ -319,7 +319,8 @@ ninja.data = [
           title: '{{ l }}',
           section: '{{ site.data[site.active_lang].strings.search.languages }}',
           handler: () => {
-            window.location.href = "{{ site.baseurl }}" + updatedUrl;
+            const path = updatedUrl.split(/[?#]/)[0];
+            window.location.href = "{{ site.baseurl }}" + (path === "/publications/" ? updatedUrl : "/");
           },
         },
       {%- else -%}

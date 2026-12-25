@@ -143,7 +143,11 @@
                     {%- endif -%}
                   </a>
                 {% else %}
-                  <a class="nav-link" {% static_href -%} href="{{ site.baseurl }}{{ page.url }}" {%- endstatic_href %}>
+                  {% assign english_url = '/' %}
+                  {% if page.page_id == 'publications' %}
+                    {% assign english_url = '/publications/' %}
+                  {% endif %}
+                  <a class="nav-link" {% static_href -%} href="{{ site.baseurl }}{{ english_url }}" {%- endstatic_href %}>
                     {% if site.country_flag %}
                       <span class="fi fi-{{ site.default_lang | split: "-" | last }}"></span>
                     {% else %}
