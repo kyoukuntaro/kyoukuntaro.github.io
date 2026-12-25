@@ -501,21 +501,8 @@ ninja.data = [{
           title: 'en-us',
           section: 'Languages',
           handler: () => {
-            window.location.href = "" + updatedUrl;
-          },
-        },{
-          id: 'lang-pt-br',
-          title: 'pt-br',
-          section: 'Languages',
-          handler: () => {
-            window.location.href = "/pt-br" + updatedUrl;
-          },
-        },{
-          id: 'lang-fr-ca',
-          title: 'fr-ca',
-          section: 'Languages',
-          handler: () => {
-            window.location.href = "/fr-ca" + updatedUrl;
+            const path = updatedUrl.split(/[?#]/)[0];
+            window.location.href = "" + (path === "/publications/" ? updatedUrl : "/");
           },
         },{
       id: 'light-theme',
